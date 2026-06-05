@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Для тебя ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#fffafa;
+font-family:'Inter',sans-serif;
+color:#4d4d4d;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:30px;
+position:relative;
+}
+
+.hero::before{
+content:'';
+position:absolute;
+inset:0;
+background:
+linear-gradient(rgba(255,250,250,.88),
+rgba(255,250,250,.95)),
+url('rose.jpg');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:550px;
+}
+
+h1{
+font-family:'Cormorant Garamond',serif;
+font-size:60px;
+font-weight:600;
+color:#2f2f2f;
+margin-bottom:20px;
+}
+
+.subtitle{
+font-size:18px;
+line-height:1.8;
+}
+
+.scroll{
+margin-top:40px;
+font-size:30px;
+animation:float 2s infinite;
+}
+
+@keyframes float{
+50%{
+transform:translateY(10px);
+}
+}
+
+.section{
+padding:80px 24px;
+max-width:900px;
+margin:auto;
+}
+
+.card{
+background:white;
+border-radius:28px;
+padding:35px;
+box-shadow:0 15px 40px rgba(0,0,0,.05);
+margin-bottom:35px;
+}
+
+.card h2{
+font-family:'Cormorant Garamond',serif;
+font-size:42px;
+margin-bottom:20px;
+color:#222;
+}
+
+.card p{
+line-height:2;
+font-size:17px;
+}
+
+.photo{
+width:100%;
+border-radius:22px;
+margin-top:25px;
+display:block;
+}
+
+.message{
+background:#fff1f4;
+padding:40px;
+border-radius:30px;
+text-align:center;
+}
+
+.message h2{
+font-family:'Cormorant Garamond',serif;
+font-size:44px;
+margin-bottom:20px;
+}
+
+.btn{
+background:#f5cfd7;
+border:none;
+padding:18px 35px;
+border-radius:999px;
+cursor:pointer;
+font-size:16px;
+transition:.3s;
+margin-top:25px;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.final{
+display:none;
+margin-top:30px;
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{
+opacity:0;
+transform:translateY(15px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+footer{
+text-align:center;
+padding:60px 20px;
+font-size:14px;
+opacity:.6;
+}
+
+.heart{
+position:fixed;
+top:-30px;
+pointer-events:none;
+font-size:20px;
+animation:fall linear forwards;
+opacity:.6;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+opacity:0;
+}
+}
+
+max-width:768px{
+
+h1{
+font-size:48px;
+}
+
+.card h2{
+font-size:34px;
+}
+
+.message h2{
+font-size:36px;
+}
+
+.card p{
+font-size:16px;
+line-height:1.9;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<div style="font-size:38px;margin-bottom:20px;">🤍</div>
+
+<h1>Прости меня</h1>
+
+<p class="subtitle">
+Мне очень важно, чтобы ты прочитала это до конца.
+Каждое слово здесь написано искренне.
+</p>
+
+<div class="scroll">↓</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<div class="card">
+
+<h2>Саша...</h2>
+
+<p>
+Я долго думал над тем, что написать.
+
+И понял, что никакие красивые слова не смогут отменить того,
+что уже произошло.
+
+Я знаю, что причинил тебе боль.
+
+И мне действительно жаль.
+
+Не потому что сейчас тяжело мне.
+
+А потому что тяжело стало тебе из-за меня.
+
+Наверное, именно это осознание оказалось самым болезненным.
+</p>
+
+<img src="hug.jpg" class="photo">
+
+</div>
+
+<div class="card">
+
+<h2>Спасибо тебе</h2>
+
+<p>
+Спасибо за твою заботу.
+
+Спасибо за поддержку.
+
+Спасибо за смех.
+
+Спасибо за вечера, которые стали особенными только потому,
+что рядом была ты.
+
+Спасибо за доверие.
+
+Спасибо за все моменты,
+которые навсегда останутся для меня важными.
+
+Я правда это ценю.
+</p>
+
+<img src="selfie.jpg" class="photo">
+
+</div>
+
+<div class="card">
+
+<h2>То, что я хочу сказать</h2>
+
+<p>
+Я не хочу искать оправдания.
+
+Не хочу объяснять свои ошибки обстоятельствами.
+
+Я просто хочу честно признать:
+я поступил неправильно.
+
+Мне жаль, что мои действия заставили тебя переживать,
+обижаться или чувствовать боль.
+
+Если бы можно было вернуть время назад,
+я бы многое сделал иначе.
+
+Но сейчас я могу только признать свою ошибку
+и попросить прощения.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Я работаю над
+
+
+собой</h2>
+
+<p>
+Я не обещаю стать идеальным.
+
+Но обещаю, что делаю выводы.
+
+Учусь быть внимательнее.
+
+Учусь беречь то,
+что действительно дорого.
+
+Учусь не ранить людей,
+которые занимают особое место в моём сердце.
+
+И особенно тебя.
+</p>
+
+<img src="rose.jpg" class="photo">
+
+</div>
+
+<div class="message">
+
+<h2>Если ты дочитала до конца ❤️</h2>
+
+<p>
+Нажми кнопку ниже.
+</p>
+
+<button class="btn" onclick="showMessage()">
+Открыть
+</button>
+
+<div id="finalMessage" class="final">
+
+<p style="line-height:2;font-size:18px;margin-top:20px;">
+
+Я не прошу простить меня сразу.
+
+Я не прошу забыть всё плохое.
+
+Мне просто хотелось,
+чтобы ты знала одну вещь.
+
+Ты очень важный человек в моей жизни.
+
+И независимо от того,
+каким будет твоё решение,
+
+я всегда буду благодарен судьбе
+за встречу с тобой.
+
+Спасибо за всё.
+
+И прости меня.
+
+🤍
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+Для самой особенной девушки ❤️
+
+</footer>
+
+<script>
+
+function showMessage(){
+document.getElementById('finalMessage').style.display='block';
+}
+
+function createHeart(){
+
+const heart=document.createElement('div');
+
+heart.className='heart';
+
+heart.innerHTML='🤍';
+
+heart.style.left=Math.random()*100+'vw';
+
+heart.style.animationDuration=
+(Math.random()*4+6)+'s';
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},10000);
+
+}
+
+setInterval(createHeart,1300);
+
+</script>
+
+</body>
+</html>
